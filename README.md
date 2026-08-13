@@ -53,7 +53,7 @@
 - Domain-Driven Design (DDD) & Clean Architecture
 - Repository pattern with domain-defined interfaces
 - Unit of Work / transaction-scoped services
-- JWT authentication (RS256/HS256)
+- JWT authentication
 - Async job queuing
 - Caching
 - OLTP vs OLAP system design considerations
