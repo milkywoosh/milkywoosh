@@ -14,10 +14,11 @@
 
 ### 🚀 About Me
 
-- 🔭 Currently working on enterprise supply chain systems and inventory management
-- 🌱 Building with the help of AI, which is everyone does nowadays
-- 🏗️ Love to discuss about Domain-Driven Design, System design, Business Process
-
+- Currently working on enterprise supply chain systems and inventory management
+- Building with the help of AI, which is everyone does nowadays
+- Love to discuss about Domain-Driven Design, OOP, System design, Business Process
+- Day to day activities related about collaboration, brainstorming, testing, CICD, and developing
+- Enjoy tinkering with the whole development end-to-end. From bispro, setting up servers, deploying apps, designing databases, to building backend and frontend
 ---
 
 ### 🛠️ Tech Stack
