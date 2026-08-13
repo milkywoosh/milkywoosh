@@ -55,22 +55,8 @@
 - Unit of Work / transaction-scoped services
 - JWT authentication (RS256/HS256)
 - Async job queuing (e.g. asynq)
+- Caching
 - OLTP vs OLAP system design considerations
-
----
-
-### 📌 Featured Projects
-
-<!--
-Replace the placeholders below with your actual repos.
-Pin these on your GitHub profile for best visibility too.
--->
-
-**[Project Name](https://github.com/your-username/repo-name)**
-Short description of what it does and the core architecture decision worth highlighting (e.g. "Go service for stock transfers using DDD + Unit of Work pattern").
-
-**[Project Name](https://github.com/your-username/repo-name)**
-Short description — what problem it solves, stack used, and any interesting technical challenge.
 
 ---
 
