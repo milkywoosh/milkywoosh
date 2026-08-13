@@ -14,11 +14,9 @@
 
 ### 🚀 About Me
 
-- 🔭 Software Developer working on enterprise supply chain systems and inventory management
-- 🏗️ Passionate about **Domain-Driven Design**
-- 🌱 Constantly deepening my understanding of system design and distributed systems
-- 💬 Ask me about Go backend patterns, API design, or database migrations
-- ⚡ Node.js · Go · React · Python
+- 🔭 Currently working on enterprise supply chain systems and inventory management
+- 🌱 Building with the help of AI, which is everyone does nowadays
+- 🏗️ Love to discuss about Domain-Driven Design, System design, Business Process
 
 ---
 
