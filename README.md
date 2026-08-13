@@ -7,6 +7,11 @@
 
 ---
 
+### 🚀 Sometimes Writing About Things
+
+- 💬 Visit my medium https://medium.com/@archer.lukman
+---
+
 ### 🚀 About Me
 
 - 🔭 Software Developer working on enterprise supply chain systems and inventory management
@@ -67,15 +72,6 @@ Short description of what it does and the core architecture decision worth highl
 
 **[Project Name](https://github.com/your-username/repo-name)**
 Short description — what problem it solves, stack used, and any interesting technical challenge.
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=milkywoosh&show_icons=true&theme=default" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=milkywoosh&layout=compact" />
-</p>
 
 ---
 
