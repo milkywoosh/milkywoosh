@@ -54,7 +54,7 @@
 - Repository pattern with domain-defined interfaces
 - Unit of Work / transaction-scoped services
 - JWT authentication (RS256/HS256)
-- Async job queuing (e.g. asynq)
+- Async job queuing
 - Caching
 - OLTP vs OLAP system design considerations
 
